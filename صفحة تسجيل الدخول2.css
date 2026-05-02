@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tahoma", sans-serif;
+}
+
+body {
+    height: 100vh;
+    /* أضفت لوناً احتياطياً في حال لم تظهر الصورة */
+    background-color: #e3effd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 380px; /* جعلته أعرض قليلاً ليناسب التصميم */
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #0050a0;
+}
+
+.input-box {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.input-box label {
+    font-size: 14px;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* تأثير جميل عند الضغط على المربع */
+.input-box input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background: #0056b3;
+    transform: translateY(-2px); /* حركة بسيطة للأعلى عند مرور الماوس */
+}
+
+.extra {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.extra a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.extra a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,181 @@
+/* استيراد خطوط جوجل */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+
+/* تنسيقات عامة وتحديد الألوان الأساسية */
+:root {
+    --primary-teal: #0d9488;    /* أزرق فيروزي غني */
+    --secondary-green: ##68AFC2;/
+    --warm-gold: #b45309;      /* ذهبي دافئ كالغروب */
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --white: #ffffff;
+    --bg-light: #f0fdfa;       /* خلفية فاتحة جداً مائلة للفيروزي */
+}
+
+body {
+    font-family: 'Cairo', sans-serif; /* خط عربي عصري */
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 1. تنسيق الهيدر البصري (Banner) */
+.about-header {
+    position: relative;
+    height: 400px; /* ارتفاع مناسب للبانر */
+    background-image: url('https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?q=80&w=1600'); /* صورة بانر افتراضية */
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.about-header .overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    /* تدرج لوني هادئ فوق الصورة */
+    background: linear-gradient(135deg, rgba(13, 148, 136, 0.8) 0%, rgba(22, 101, 52, 0.6) 100%);
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.about-header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin: 0 0 15px 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.about-header p {
+    font-size: 1.4rem;
+    opacity: 0.9;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* 2. تنسيق القسم التعريفي الأساسي (نص وصورة) */
+.about-main {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr; /* خلية نص عريضة وخلية صورة ضيقة */
+    gap: 50px;
+    align-items: center;
+}
+
+.text-block h2 {
+    color: var(--primary-teal);
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+}
+
+.brand-name {
+    color: var(--secondary-green);
+    border-bottom: 2px solid var(--primary-teal);
+}
+
+.text-block p {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.image-block {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(13, 148, 136, 0.15); /* ظل لوني خفيف */
+}
+
+/* 3. تنسيق قسم المميزات الملونة (الأكثر حيوية) */
+.about-features {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-features h2 {
+    font-size: 2.2rem;
+    margin-bottom: 60px;
+    color: var(--secondary-green);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* تنسيق الأيقونات */
+.feature-card i {
+    font-size: 3rem;
+    margin-bottom: 25px;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* تطبيق تدرجات الألوان المختلفة على الكروت */
+
+/* الكارت الأزرق */
+.feature-card.f-blue {
+    border-top: 4px solid var(--primary-teal);
+}
+.feature-card.f-blue i { color: var(--primary-teal); }
+.feature-card.f-blue h3 { color: var(--primary-teal); }
+
+/* الكارت الأخضر */
+.feature-card.f-green {
+    border-top: 4px solid var(--secondary-green);
+}
+.feature-card.f-green i { color: var(--secondary-green); }
+.feature-card.f-green h3 { color: var(--secondary-green); }
+
+/* الكارت الذهبي */
+.feature-card.f-gold {
+    border-top: 4px solid var(--warm-gold);
+}
+.feature-card.f-gold i { color: var(--warm-gold); }
+.feature-card.f-gold h3 { color: var(--warm-gold); }
+
+
+/* التجاوب مع الهواتف */
+@media (max-width: 992px) {

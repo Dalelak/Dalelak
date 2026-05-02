@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f5f5f5;
+  direction: rtl;
+}
+
+/* الهيدر */
+header {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* قسم الكروت */
+.destinations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+/* الكارد */
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+/* حركة عند المرور */
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* الصور */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* النص */
+.card h2 {
+  margin: 10px;
+}
+
+.card p {
+  margin: 10px;
+  color: #555;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #333;
+  color: white;
+}
